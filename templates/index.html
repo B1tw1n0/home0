@@ -1,0 +1,70 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна сторінка</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="{% url 'home' %}">Головна</a></li>
+                <li><a href="{% url 'about' %}">Про нас</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Вітаємо у нашому магазині!</h1>
+        </section>
+
+        <section class="new-arrivals">
+            <h2>Новинки</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <span class="product-tag">Новинка</span>
+                    <h3>Смартфон</h3>
+                    <p>Потужний процесор, сучасний дизайн.</p>
+                    <p class="price">15,999 грн</p>
+                    <a href="#" class="buy-button">Купити</a>
+                </div>
+                <div class="product-card">
+                    <span class="product-tag">Новинка</span>
+                    <h3>Навушники</h3>
+                    <p>Чистий звук.</p>
+                    <p class="price">4,499 грн</p>
+                    <a href="#" class="buy-button">Купити</a>
+                </div>
+                <div class="product-card">
+                    <span class="product-tag">Новинка</span>
+                    <h3>Смарт-годинник</h3>
+                    <p>Стиль та функціональність.</p>
+                    <p class="price">6,799 грн</p>
+                    <a href="#" class="buy-button">Купити</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="best-sellers">
+            <h2>Хіти продажів</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <span class="product-tag best-seller">Хіт</span>
+                    <h3>Ноутбук</h3>
+                    <p>Для роботи та розваг.</p>
+                    <p class="price">29,999 грн</p>
+                    <a href="#" class="buy-button">Купити</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Ваш магазин. Всі права захищено.</p>
+    </footer>
+</body>
+</html>
